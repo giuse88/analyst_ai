@@ -1,0 +1,46 @@
+{
+  "topic": "uk_insurance_peers",
+  "summary": "Compare major UK-listed insurers (Prudential, Aviva, M&G, Legal & General) against relevant peers to identify investment ideas.",
+  "companies": [
+    {
+      "name": "Prudential plc",
+      "ticker": "PRU.L",
+      "rationale": "Named in brief; UK-listed life insurer focused on Asia and Africa growth markets."
+    },
+    {
+      "name": "Aviva plc",
+      "ticker": "AV.L",
+      "rationale": "Named in brief; diversified UK life and general insurer with strong capital return story."
+    },
+    {
+      "name": "M&G plc",
+      "ticker": "MNG.L",
+      "rationale": "Named in brief; UK savings and asset management business spun out of Prudential."
+    },
+    {
+      "name": "Legal & General Group plc",
+      "ticker": "LGEN.L",
+      "rationale": "Named in brief; leader in UK bulk annuities/PRT and asset management."
+    },
+    {
+      "name": "Phoenix Group Holdings plc",
+      "ticker": "PHNX.L",
+      "rationale": "Key UK closed-book life consolidator and high-yield peer to L&G and Aviva."
+    },
+    {
+      "name": "St. James's Place plc",
+      "ticker": "STJ.L",
+      "rationale": "Major UK wealth management peer overlapping with M&G's savings franchise."
+    },
+    {
+      "name": "Just Group plc",
+      "ticker": "JUST.L",
+      "rationale": "Specialist UK retirement and bulk annuity provider, smaller-cap peer to L&G."
+    },
+    {
+      "name": "Admiral Group plc",
+      "ticker": "ADM.L",
+      "rationale": "Leading UK general insurer providing P&C comparison against Aviva's non-life business."
+    }
+  ]
+}
